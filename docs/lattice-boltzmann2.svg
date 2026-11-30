@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg">
+  <g id="layer1">
+    <rect
+       style="fill:#ffffff;stroke:#000000;stroke-width:0.539001"
+       id="rect1"
+       width="127.17593"
+       height="68.774902"
+       x="36.116428"
+       y="72.269501" />
+    <ellipse
+       style="fill:#000000;stroke:#000000;stroke-width:0.495526"
+       id="path1"
+       cx="73.76973"
+       cy="127.58085"
+       rx="12.700909"
+       ry="13.085126" />
+    <rect
+       style="fill:#ff0000;stroke:#ff0000;stroke-width:0.56932"
+       id="rect2"
+       width="13.033072"
+       height="68.744583"
+       x="23.452415"
+       y="72.28466" />
+    <rect
+       style="fill:#0000ff;stroke:#0000ff;stroke-width:0.570867"
+       id="rect3"
+       width="13.031522"
+       height="69.127251"
+       x="162.9241"
+       y="72.285431" />
+  </g>
+</svg>

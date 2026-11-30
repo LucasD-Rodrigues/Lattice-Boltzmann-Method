@@ -1,0 +1,31 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Generate asymmetric LBM data",
+			"type": "shell",
+			"command": "C:\\Users\\Lucas\\miniconda3\\envs\\General\\python.exe",
+			"args": [
+				"calculations.py",
+				"--svg",
+				"docs/lattice-boltzmann2.svg",
+				"--nx",
+				"400",
+				"--ny",
+				"220",
+				"--steps",
+				"10000",
+				"--tau",
+				"0.8",
+				"--inlet-velocity",
+				"0.05",
+				"--snapshot-interval",
+				"100",
+				"--output",
+				"data/lattice-boltzmann-asymmetric.npz"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
