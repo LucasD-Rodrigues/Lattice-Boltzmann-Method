@@ -308,7 +308,7 @@ def main() -> None:
     parser.add_argument("--nx", type=int, default=400)
     parser.add_argument("--ny", type=int, default=220)
     parser.add_argument("--steps", type=int, default=10_000)
-    parser.add_argument("--tau", type=float, default=0.8)
+    parser.add_argument("--tau", type=float, default=0.7)
     parser.add_argument("--inlet-velocity", type=float, default=0.05)
     parser.add_argument("--snapshot-interval", type=int, default=100)
     parser.add_argument(

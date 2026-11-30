@@ -12,6 +12,12 @@ As regiões são interpretadas pelas cores definidas no enunciado:
 
 O domínio do escoamento é limitado pelo maior retângulo branco do SVG. Suas coordenadas são transferidas para uma malha cartesiana D2Q9 de `Nx × Ny` nós. Cada nó recebe o estado de fluido, obstáculo, entrada ou saída. Para os resultados iniciais deste projeto foram adotados `Nx = 400`, `Ny = 220`, correspondentes a uma resolução lateral maior que a largura física relativa do domínio enviado.
 
+Uma segunda geometria está disponível em
+[`docs/lattice-boltzmann2.svg`](lattice-boltzmann2.svg). Nesta configuração,
+a elipse preta foi deslocada 20 unidades do SVG no sentido positivo do eixo
+vertical. Esse deslocamento rompe a simetria superior-inferior do domínio e
+permite comparar o escoamento assimétrico com a geometria original.
+
 ## Modelo Lattice-Boltzmann D2Q9
 
 Os nove vetores de velocidade da rede D2Q9 são ((Eq. 2)):

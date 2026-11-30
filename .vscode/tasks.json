@@ -26,6 +26,32 @@
 			],
 			"isBackground": false,
 			"problemMatcher": []
+		},
+		{
+			"label": "Generate asymmetric LBM data with 1000 steps",
+			"type": "shell",
+			"command": "C:\\Users\\Lucas\\miniconda3\\envs\\General\\python.exe",
+			"args": [
+				"calculations.py",
+				"--svg",
+				"docs/lattice-boltzmann2.svg",
+				"--nx",
+				"400",
+				"--ny",
+				"220",
+				"--steps",
+				"1000",
+				"--tau",
+				"0.8",
+				"--inlet-velocity",
+				"0.05",
+				"--snapshot-interval",
+				"100",
+				"--output",
+				"data/lattice-boltzmann-asymmetric.npz"
+			],
+			"isBackground": false,
+			"problemMatcher": []
 		}
 	]
 }
