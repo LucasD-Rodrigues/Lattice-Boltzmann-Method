@@ -10,6 +10,7 @@ import argparse
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 from pathlib import Path
+from tqdm.cli import tqdm
 
 import numpy as np
 
@@ -192,8 +193,8 @@ def equilibrium(
 
 def run_simulation(
     geometry: Geometry,
-    steps: int = 10_000,
-    tau: float = 0.8,
+    steps: int = 5_000,
+    tau: float = 0.55,
     inlet_velocity: float = 0.05,
     snapshot_interval: int = 100,
 ) -> tuple[np.ndarray, np.ndarray, np.ndarray, np.ndarray, np.ndarray]:
@@ -222,7 +223,7 @@ def run_simulation(
 
     moving = geometry.fluid & ~geometry.inlet & ~geometry.outlet
 
-    for step in range(steps + 1):
+    for step in tqdm(range(steps + 1)):
         if step % snapshot_interval == 0:
             density_snapshots[snapshot_index] = density
             velocity_x_snapshots[snapshot_index] = velocity_x
@@ -307,8 +308,8 @@ def main() -> None:
     )
     parser.add_argument("--nx", type=int, default=400)
     parser.add_argument("--ny", type=int, default=220)
-    parser.add_argument("--steps", type=int, default=10_000)
-    parser.add_argument("--tau", type=float, default=0.7)
+    parser.add_argument("--steps", type=int, default=5_000)
+    parser.add_argument("--tau", type=float, default=0.55)
     parser.add_argument("--inlet-velocity", type=float, default=0.05)
     parser.add_argument("--snapshot-interval", type=int, default=100)
     parser.add_argument(
@@ -320,7 +321,7 @@ def main() -> None:
     parser.add_argument(
         "--output",
         type=Path,
-        default=Path("data/lattice-boltzmann.npz"),
+        default=Path("data/lattice-boltzmann-turbulence-test.npz"),
     )
     args = parser.parse_args()
 

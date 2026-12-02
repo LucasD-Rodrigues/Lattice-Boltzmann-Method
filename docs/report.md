@@ -80,6 +80,19 @@ $$
 
 Foram adotados inicialmente `tau = 0.8`, `rho = 1` e `u_in = 0.05 lu/ts`. Assim, `nu = 0.1 lu²/ts`. Essas escolhas têm baixa compressibilidade numérica e estabilidade inicial.
 
+Na comparacao de sensibilidade documentada em
+[`docs/results.md`](results.md), tambem foi executado o caso `tau = 0.7`.
+Pela (Eq. 8), isso corresponde a `nu = 0.0667 lu²/ts`, menor que a viscosidade
+do caso de referencia. Para a velocidade de entrada `u_in = 0.05 lu/ts` e o
+diametro aproximado do obstaculo de `84 lu`, o numero de Reynolds estimado e
+`Re ≈ 63`; essa estimativa caracteriza o parametro de entrada, nao valida por
+si so um regime turbulento.
+
+Um teste adicional com `tau = 0.55` tem `nu = 0.0167 lu²/ts` e, para as mesmas
+`u_in` e dimensao do obstaculo, `Re ≈ 252`. O campo e bidimensional; seus
+resultados indicam a resposta deste modelo 2D e nao demonstram turbulencia
+tridimensional.
+
 ## Condições de contorno
 
 Nos nós sólidos e nas superfícies superior e inferior, a implementação utiliza aproximação de parede sem deslizamento por bounce-back completo ((Eq. 9)):
