@@ -97,4 +97,13 @@ visualizacao de rotacao do escoamento; nao comprova turbulencia tridimensional
 plenamente desenvolvida nem convergencia estatistica.
 
 O notebook [`turbulence-vorticity.ipynb`](../turbulence-vorticity.ipynb)
-carrega o arquivo `.npz` existente e reproduz o plot.
+carrega o arquivo `.npz` existente e reproduz o mapa de vorticidade.
+
+### Componente horizontal da velocidade e linhas de corrente
+
+![Componente horizontal da velocidade com linhas de corrente](../turbulence-test-ux-streamplot.png)
+
+Esta figura separada mostra `u_x` em cor (`lu/ts`) e sobrepoe as linhas de
+corrente do campo de velocidade `(u_x, u_y)`. As linhas sao interrompidas nas
+regioes solidas; os eixos espaciais estao em unidades do SVG. O mesmo notebook
+reproduz esta figura.
